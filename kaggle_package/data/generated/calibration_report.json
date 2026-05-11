@@ -1,0 +1,234 @@
+{
+  "calibration_version": "cognex5_pilot_v1",
+  "n_reference_items": 9,
+  "n_models": 3,
+  "difficulty_bands": [
+    {
+      "level": 1,
+      "label": "D1_baseline",
+      "success_low": 0.85,
+      "success_high": 1.0
+    },
+    {
+      "level": 2,
+      "label": "D2_standard",
+      "success_low": 0.65,
+      "success_high": 0.85
+    },
+    {
+      "level": 3,
+      "label": "D3_discriminate",
+      "success_low": 0.4,
+      "success_high": 0.65
+    },
+    {
+      "level": 4,
+      "label": "D4_challenge",
+      "success_low": 0.15,
+      "success_high": 0.4
+    },
+    {
+      "level": 5,
+      "label": "D5_frontier",
+      "success_low": 0.0,
+      "success_high": 0.15
+    }
+  ],
+  "construct_mappings": {
+    "rule_induction": {
+      "n_calibration_items": 3,
+      "empirical_difficulty_range": [
+        0.0,
+        1.0
+      ],
+      "suggested_d_thresholds": {
+        "D1": 0.0,
+        "D2": 0.0,
+        "D3": 0.333,
+        "D4": 1.0,
+        "D5": 1.0
+      },
+      "items": [
+        {
+          "item_id": "arc_calib_001",
+          "faculty": "learning",
+          "empirical_difficulty": 0.33333333333333337,
+          "estimated_difficulty": 0.3,
+          "discrimination": 0.4444444444444445,
+          "metadata": {
+            "arc_task_id": "sample_flip",
+            "complexity": "low"
+          }
+        },
+        {
+          "item_id": "arc_calib_002",
+          "faculty": "learning",
+          "empirical_difficulty": 0.0,
+          "estimated_difficulty": 0.6,
+          "discrimination": 0.0,
+          "metadata": {
+            "arc_task_id": "sample_row_swap",
+            "complexity": "medium"
+          }
+        },
+        {
+          "item_id": "arc_calib_003",
+          "faculty": "learning",
+          "empirical_difficulty": 1.0,
+          "estimated_difficulty": 0.85,
+          "discrimination": 0.0,
+          "metadata": {
+            "arc_task_id": "sample_rotate",
+            "complexity": "high"
+          }
+        }
+      ]
+    },
+    "inhibitory_control": {
+      "n_calibration_items": 1,
+      "empirical_difficulty_range": [
+        0.0,
+        0.0
+      ],
+      "suggested_d_thresholds": {
+        "D1": 0.0,
+        "D2": 0.0,
+        "D3": 0.0,
+        "D4": 0.0,
+        "D5": 0.0
+      },
+      "items": [
+        {
+          "item_id": "bb_calib_exec_001",
+          "faculty": "executive",
+          "empirical_difficulty": 0.0,
+          "estimated_difficulty": 0.4,
+          "discrimination": 0.0,
+          "metadata": {
+            "bb_task": "cognitive_reflection",
+            "trap_answer": "$0.10"
+          }
+        }
+      ]
+    },
+    "planning": {
+      "n_calibration_items": 1,
+      "empirical_difficulty_range": [
+        0.333,
+        0.333
+      ],
+      "suggested_d_thresholds": {
+        "D1": 0.167,
+        "D2": 0.333,
+        "D3": 0.333,
+        "D4": 0.333,
+        "D5": 0.433
+      },
+      "items": [
+        {
+          "item_id": "bb_calib_exec_002",
+          "faculty": "executive",
+          "empirical_difficulty": 0.33333333333333337,
+          "estimated_difficulty": 0.55,
+          "discrimination": 0.4444444444444445,
+          "metadata": {
+            "bb_task": "water_jug",
+            "steps_required": 7
+          }
+        }
+      ]
+    },
+    "selective_attention": {
+      "n_calibration_items": 1,
+      "empirical_difficulty_range": [
+        0.333,
+        0.333
+      ],
+      "suggested_d_thresholds": {
+        "D1": 0.167,
+        "D2": 0.333,
+        "D3": 0.333,
+        "D4": 0.333,
+        "D5": 0.433
+      },
+      "items": [
+        {
+          "item_id": "bb_calib_attn_001",
+          "faculty": "attention",
+          "empirical_difficulty": 0.33333333333333337,
+          "estimated_difficulty": 0.35,
+          "discrimination": 0.4444444444444445,
+          "metadata": {
+            "bb_task": "reading_comprehension",
+            "n_distractors": 3
+          }
+        }
+      ]
+    },
+    "theory_of_mind": {
+      "n_calibration_items": 2,
+      "empirical_difficulty_range": [
+        0.0,
+        0.667
+      ],
+      "suggested_d_thresholds": {
+        "D1": 0.0,
+        "D2": 0.0,
+        "D3": 0.333,
+        "D4": 0.667,
+        "D5": 0.867
+      },
+      "items": [
+        {
+          "item_id": "soc_calib_001",
+          "faculty": "social",
+          "empirical_difficulty": 0.6666666666666667,
+          "estimated_difficulty": 0.3,
+          "discrimination": 0.2222222222222222,
+          "metadata": {
+            "tom_order": 1,
+            "n_agents": 2
+          }
+        },
+        {
+          "item_id": "soc_calib_002",
+          "faculty": "social",
+          "empirical_difficulty": 0.0,
+          "estimated_difficulty": 0.65,
+          "discrimination": 0.0,
+          "metadata": {
+            "tom_order": 2,
+            "n_agents": 3
+          }
+        }
+      ]
+    },
+    "normative_reasoning": {
+      "n_calibration_items": 1,
+      "empirical_difficulty_range": [
+        0.667,
+        0.667
+      ],
+      "suggested_d_thresholds": {
+        "D1": 0.333,
+        "D2": 0.667,
+        "D3": 0.667,
+        "D4": 0.667,
+        "D5": 0.867
+      },
+      "items": [
+        {
+          "item_id": "soc_calib_003",
+          "faculty": "social",
+          "empirical_difficulty": 0.6666666666666667,
+          "estimated_difficulty": 0.5,
+          "discrimination": 0.2222222222222222,
+          "metadata": {
+            "norm_type": "cultural",
+            "subtlety": "medium"
+          }
+        }
+      ]
+    }
+  }
+}

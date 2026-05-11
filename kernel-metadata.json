@@ -1,0 +1,23 @@
+{
+  "id": "taiwofeyijimi/cognex-5-benchmark",
+  "id_no": 115169680,
+  "title": "COGNEX-5 Benchmark",
+  "code_file": "cognex-5-benchmark.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "personal benchmark"
+  ],
+  "dataset_sources": [
+    "taiwofeyijimi/agi-cognex5-eval-dataset"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/personal-benchmarks-new@sha256:3c1cd2d2cb0904e11299fb41bed8ae516e3938046433104a4be08e77d2586bf5",
+  "machine_shape": "None"
+}

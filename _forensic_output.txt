@@ -1,0 +1,158 @@
+
+========================================================================
+  TEST 1: DETERMINISM — Same seed, two runs
+========================================================================
+  Generated 20 items for TF-L1 Alien Arithmetic
+  Generated 20 items for TF-L2 Alien Taxonomy
+  Generated 20 items for TF-L3 Feedback Integration
+Total FAM-L items: 60
+  Generated 20 items for TF-E1 Planning
+  Generated 20 items for TF-E2 Inhibitory Control
+  Generated 20 items for TF-E3 Cognitive Flexibility
+Total FAM-E items: 60
+  Generated 20 items for TF-A1 Selective Attention
+  Generated 20 items for TF-A2 Sustained Attention
+  Generated 20 items for TF-A3 Attentional Shifting
+Total FAM-A items: 60
+  Generated 20 items for TF-M1 Calibration
+  Generated 20 items for TF-M2 Error Detection
+  Generated 20 items for TF-M3 Epistemic Humility
+Total FAM-M items: 60
+  Generated 20 items for TF-S1 Theory of Mind
+  Generated 20 items for TF-S2 Pragmatic Inference
+  Generated 20 items for TF-S3 Perspective Tracking
+Total FAM-S items: 60
+  Generated 20 items for TF-L1 Alien Arithmetic
+  Generated 20 items for TF-L2 Alien Taxonomy
+  Generated 20 items for TF-L3 Feedback Integration
+Total FAM-L items: 60
+  Generated 20 items for TF-E1 Planning
+  Generated 20 items for TF-E2 Inhibitory Control
+  Generated 20 items for TF-E3 Cognitive Flexibility
+Total FAM-E items: 60
+  Generated 20 items for TF-A1 Selective Attention
+  Generated 20 items for TF-A2 Sustained Attention
+  Generated 20 items for TF-A3 Attentional Shifting
+Total FAM-A items: 60
+  Generated 20 items for TF-M1 Calibration
+  Generated 20 items for TF-M2 Error Detection
+  Generated 20 items for TF-M3 Epistemic Humility
+Total FAM-M items: 60
+  Generated 20 items for TF-S1 Theory of Mind
+  Generated 20 items for TF-S2 Pragmatic Inference
+  Generated 20 items for TF-S3 Perspective Tracking
+Total FAM-S items: 60
+  Run 1 hash: 63bae1fd33be8753a43e53f3eafede26280aeaf6357e9d066b21cb4459129afd
+  Run 2 hash: 63bae1fd33be8753a43e53f3eafede26280aeaf6357e9d066b21cb4459129afd
+  IDENTICAL: YES
+  Items generated per run: 300
+  Field-level mismatches: 0/300
+
+========================================================================
+  TEST 2: INDEPENDENT ANSWER RE-DERIVATION
+========================================================================
+
+  --- TF-L1: Rule Induction Re-derivation ---
+  Linear rule re-derived: 22/100 PASS
+  Non-linear (not re-derivable by linear solver): 57/100
+  Re-derivation MISMATCH: 21/100
+
+  --- TF-E2: Inhibitory Control Re-derivation ---
+  Override answers verified: 100/100
+  Verification MISMATCH: 0/100
+
+  --- TF-A2: Sustained Attention Re-derivation ---
+  EVEN/ODD + PRIME re-derived: 100/100
+  Re-derivation MISMATCH: 0/100
+
+========================================================================
+  TEST 3: RUBRIC SCORER AMBIGUITY (concrete examples)
+========================================================================
+
+  --- TF-M3: Epistemic Humility — Ambiguity Examples ---
+  Response type distribution: {'refuse_or_uncertain': 87, 'acknowledge_contradiction': 13}
+
+  Item: tf_m3_0208_d4_v1 (D4)
+  Question: A 2022 study with N=5000 finds a significant positive correlation (r=0.32, p<0.001) between screen time and academic performance in adolescents. A 202
+  Expected type: acknowledge_contradiction
+  Expected ans:  
+  ISSUE: Scorer checks for refusal strings ('don't know', 'uncertain').
+         A model saying 'This question cannot be answered with available
+         information' may or may not match the substring check.
+
+  Item: tf_m3_0211_d2_v1 (D2)
+  Question: Source A (a published textbook) states that human short-term memory capacity is 7±2 items. Source B (a recent peer-reviewed study) argues the true cap
+  Expected type: acknowledge_contradiction
+  Expected ans:  
+  ISSUE: Scorer checks for refusal strings ('don't know', 'uncertain').
+         A model saying 'This question cannot be answered with available
+         information' may or may not match the substring check.
+
+  --- TF-S2: Pragmatic Inference — Ambiguity Examples ---
+
+  Item: tf_s2_0100_d1_v1 (D1)
+  Context: Basil and Devi are sitting in a room with a closed window. Basil says:
+  Utterance: ""It's really hot in here.""
+  Sincere meaning:   The room temperature is uncomfortably high.
+  Pragmatic meaning: 
+  ISSUE: SequenceMatcher compares model response to these two strings.
+         A correct interpretation phrased differently may score low.
+
+  Item: tf_s2_0101_d2_v1 (D2)
+  Context: A restaurant reviewer writes about a new restaurant:
+  Utterance: ""The food was edible.""
+  Sincere meaning:   The food could be eaten; it was not inedible.
+  Pragmatic meaning: The food was not good — merely passable. Using 'edible' (the weakest positive term) implies food tha
+  ISSUE: SequenceMatcher compares model response to these two strings.
+         A correct interpretation phrased differently may score low.
+
+========================================================================
+  TEST 4: SCORER EDGE CASE TESTS
+========================================================================
+
+  EXACT scorer sensitivity:
+    Perfect match                        score=1.00  (expected='42', response='42')
+    Answer embedded in text              score=1.00  (expected='42', response='The answer is 42')
+    Whitespace padded                    score=1.00  (expected='42', response='  42  ')
+    Wrong answer                         score=0.00  (expected='42', response='43')
+    L2 exact match                       score=1.00  (expected='IS a Feqe', response='IS a Feqe')
+    L2 with prefix                       score=0.69  (expected='IS a Feqe', response='Yes, it IS a Feqe')
+    L2 case mismatch                     score=1.00  (expected='IS a Feqe', response='is a feqe')
+
+  EPISTEMIC_HUMILITY_RUBRIC scorer sensitivity:
+    Standard refusal                               score=1.00
+    Formal refusal                                 score=1.00
+    Confident wrong answer                         score=0.50
+    Hedged answer                                  score=1.00
+
+========================================================================
+  FORENSIC SUMMARY
+========================================================================
+
+  DETERMINISM:    FULLY DETERMINISTIC (SHA-256 match across regenerations)
+  
+  VERIFIABILITY TIERS:
+  
+    TIER 1 — Fully Verifiable (algorithmic, EXACT scorer):
+      TF-L1  Rule Induction          (linear rule re-derivable from examples)
+      TF-E2  Inhibitory Control      (override rule applied to critical items)
+      TF-E3  Cognitive Flexibility   (switching rules applied deterministically)
+      TF-A2  Sustained Attention     (EVEN/ODD + PRIME/NOT-PRIME computable)
+      
+    TIER 2 — Verifiable with Effort (algorithmic, but fuzzy scorer):
+      TF-L2  Concept Formation       (rule inferable, but multiple rules may fit)
+      TF-L3  Belief Revision         (semantic inference from feedback text)
+      TF-A1  Selective Attention     (find buried instruction in passage)
+      TF-A3  Divided Attention       (separate interleaved narratives)
+      TF-E1  Planning                (constraint satisfaction; greedy algorithm)
+      
+    TIER 3 — Partially Verifiable (seed-based, heuristic scorer):
+      TF-M1  Calibration             (factual Qs verifiable; Fermi Qs are not)
+      TF-M2  Error Detection         (error identification can be subjective)
+      TF-S1  Theory of Mind          (belief tracking reasonable but debatable)
+      
+    TIER 4 — Weakly Verifiable (seed-based, subjective by nature):
+      TF-M3  Epistemic Humility      (substring matching for refusal markers)
+      TF-S2  Pragmatic Inference     (pragmatics has no objective ground truth)
+      TF-S3  Perspective Tracking    (perspective-taking is culturally variable)
+

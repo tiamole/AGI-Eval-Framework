@@ -1,0 +1,703 @@
+{
+  "meta": {
+    "n_items": 1500,
+    "n_models": 5,
+    "seed": 42,
+    "model_tiers": [
+      "T1_weak",
+      "T2_basic",
+      "T3_mid",
+      "T4_strong",
+      "T5_frontier"
+    ]
+  },
+  "summary": {
+    "overall": {
+      "mean_cronbach_alpha": 0.994,
+      "alpha_pass": true,
+      "mean_point_biserial": 0.5586,
+      "rpb_pass": true,
+      "mean_effective_range_pct": 84.1,
+      "er_pass": true,
+      "total_flagged_items": 1017
+    },
+    "faculty_summary": {
+      "attention": {
+        "alpha": 0.9946,
+        "rpb": 0.5882,
+        "eff_range": 86.3,
+        "flagged": 191
+      },
+      "executive": {
+        "alpha": 0.9942,
+        "rpb": 0.5683,
+        "eff_range": 84.0,
+        "flagged": 184
+      },
+      "learning": {
+        "alpha": 0.9947,
+        "rpb": 0.5927,
+        "eff_range": 85.7,
+        "flagged": 193
+      },
+      "metacognition": {
+        "alpha": 0.9933,
+        "rpb": 0.5309,
+        "eff_range": 81.3,
+        "flagged": 220
+      },
+      "social_cognition": {
+        "alpha": 0.993,
+        "rpb": 0.513,
+        "eff_range": 83.3,
+        "flagged": 229
+      }
+    },
+    "difficulty_curve_verdicts": {
+      "1": {
+        "observed": 0.8967,
+        "target": "90-95%",
+        "verdict": "MARGINAL"
+      },
+      "2": {
+        "observed": 0.7667,
+        "target": "70-80%",
+        "verdict": "PASS"
+      },
+      "3": {
+        "observed": 0.54,
+        "target": "45-60%",
+        "verdict": "PASS"
+      },
+      "4": {
+        "observed": 0.2533,
+        "target": "20-35%",
+        "verdict": "PASS"
+      },
+      "5": {
+        "observed": 0.1567,
+        "target": "5-15%",
+        "verdict": "MARGINAL"
+      }
+    },
+    "task_family_summary": {
+      "TF-A1": {
+        "alpha": 0.9842,
+        "rpb": 0.5908,
+        "disc": 0.382
+      },
+      "TF-A2": {
+        "alpha": 0.9842,
+        "rpb": 0.5952,
+        "disc": 0.446
+      },
+      "TF-A3": {
+        "alpha": 0.9831,
+        "rpb": 0.5785,
+        "disc": 0.448
+      },
+      "TF-E1": {
+        "alpha": 0.9828,
+        "rpb": 0.5723,
+        "disc": 0.414
+      },
+      "TF-E2": {
+        "alpha": 0.983,
+        "rpb": 0.5759,
+        "disc": 0.394
+      },
+      "TF-E3": {
+        "alpha": 0.9819,
+        "rpb": 0.5567,
+        "disc": 0.411
+      },
+      "TF-L1": {
+        "alpha": 0.983,
+        "rpb": 0.5697,
+        "disc": 0.386
+      },
+      "TF-L2": {
+        "alpha": 0.9842,
+        "rpb": 0.5894,
+        "disc": 0.414
+      },
+      "TF-L3": {
+        "alpha": 0.9856,
+        "rpb": 0.619,
+        "disc": 0.404
+      },
+      "TF-M1": {
+        "alpha": 0.9805,
+        "rpb": 0.5366,
+        "disc": 0.365
+      },
+      "TF-M2": {
+        "alpha": 0.98,
+        "rpb": 0.5228,
+        "disc": 0.328
+      },
+      "TF-M3": {
+        "alpha": 0.98,
+        "rpb": 0.5333,
+        "disc": 0.38
+      },
+      "TF-S1": {
+        "alpha": 0.9795,
+        "rpb": 0.5201,
+        "disc": 0.351
+      },
+      "TF-S2": {
+        "alpha": 0.9781,
+        "rpb": 0.512,
+        "disc": 0.353
+      },
+      "TF-S3": {
+        "alpha": 0.9796,
+        "rpb": 0.5068,
+        "disc": 0.322
+      }
+    }
+  },
+  "difficulty_curves": {
+    "T1_weak": {
+      "1": 0.6333,
+      "2": 0.4133,
+      "3": 0.1933,
+      "4": 0.0933,
+      "5": 0.04
+    },
+    "T2_basic": {
+      "1": 0.6867,
+      "2": 0.4733,
+      "3": 0.33,
+      "4": 0.15,
+      "5": 0.0533
+    },
+    "T3_mid": {
+      "1": 0.78,
+      "2": 0.6,
+      "3": 0.3367,
+      "4": 0.1667,
+      "5": 0.07
+    },
+    "T4_strong": {
+      "1": 0.8233,
+      "2": 0.6867,
+      "3": 0.4633,
+      "4": 0.3,
+      "5": 0.0933
+    },
+    "T5_frontier": {
+      "1": 0.8967,
+      "2": 0.7667,
+      "3": 0.54,
+      "4": 0.2533,
+      "5": 0.1567
+    }
+  },
+  "faculty_metrics": {
+    "attention": {
+      "n_items": 300,
+      "cronbach_alpha": 0.9946,
+      "mean_rpb": 0.5882,
+      "effective_range_pct": 86.3,
+      "floor_items": 39,
+      "ceiling_items": 2,
+      "n_flagged": 191,
+      "flagged_items": [
+        {
+          "item_id": "tf_a1_0000_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.211)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0002_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.316)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0003_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.01)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0004_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.01)",
+            "low_rpb(0.1439)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0007_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.457)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0008_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.432)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0009_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.347)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0010_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.486)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0011_d2_v1",
+          "flags": [
+            "low_discrimination(a=0.255)"
+          ]
+        },
+        {
+          "item_id": "tf_a1_0014_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.252)"
+          ]
+        }
+      ]
+    },
+    "executive": {
+      "n_items": 300,
+      "cronbach_alpha": 0.9942,
+      "mean_rpb": 0.5683,
+      "effective_range_pct": 84.0,
+      "floor_items": 45,
+      "ceiling_items": 3,
+      "n_flagged": 184,
+      "flagged_items": [
+        {
+          "item_id": "tf_e1_0001_d2_v1",
+          "flags": [
+            "low_discrimination(a=0.01)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0003_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.27)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0004_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.352)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0005_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.263)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0008_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.413)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0009_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.273)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0010_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.224)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0012_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.303)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0013_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.45)"
+          ]
+        },
+        {
+          "item_id": "tf_e1_0014_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.342)"
+          ]
+        }
+      ]
+    },
+    "learning": {
+      "n_items": 300,
+      "cronbach_alpha": 0.9947,
+      "mean_rpb": 0.5927,
+      "effective_range_pct": 85.7,
+      "floor_items": 41,
+      "ceiling_items": 2,
+      "n_flagged": 193,
+      "flagged_items": [
+        {
+          "item_id": "tf_l1_0000_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.287)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0001_d2_v1",
+          "flags": [
+            "low_discrimination(a=0.152)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0003_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.2)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0004_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.273)",
+            "low_rpb(0.1691)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0006_d2_v1",
+          "flags": [
+            "low_discrimination(a=0.115)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0007_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.485)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0009_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.226)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0010_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.464)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0011_d2_v1",
+          "flags": [
+            "low_discrimination(a=0.365)"
+          ]
+        },
+        {
+          "item_id": "tf_l1_0013_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.091)"
+          ]
+        }
+      ]
+    },
+    "metacognition": {
+      "n_items": 300,
+      "cronbach_alpha": 0.9933,
+      "mean_rpb": 0.5309,
+      "effective_range_pct": 81.3,
+      "floor_items": 54,
+      "ceiling_items": 2,
+      "n_flagged": 220,
+      "flagged_items": [
+        {
+          "item_id": "tf_m1_0001_d2_v1",
+          "flags": [
+            "low_discrimination(a=0.01)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0002_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.01)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0003_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.148)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0004_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.141)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0005_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.434)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0006_d2_v1",
+          "flags": [
+            "low_discrimination(a=0.401)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0007_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.318)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0009_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.061)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0010_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.419)"
+          ]
+        },
+        {
+          "item_id": "tf_m1_0012_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.01)"
+          ]
+        }
+      ]
+    },
+    "social_cognition": {
+      "n_items": 300,
+      "cronbach_alpha": 0.993,
+      "mean_rpb": 0.513,
+      "effective_range_pct": 83.3,
+      "floor_items": 46,
+      "ceiling_items": 4,
+      "n_flagged": 229,
+      "flagged_items": [
+        {
+          "item_id": "tf_s1_0000_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.01)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0001_d2_v1",
+          "flags": [
+            "low_discrimination(a=0.241)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0002_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.442)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0003_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.01)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0004_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.154)",
+            "low_rpb(0.1849)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0007_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.316)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0008_d4_v1",
+          "flags": [
+            "low_discrimination(a=0.208)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0009_d5_v1",
+          "flags": [
+            "low_discrimination(a=0.326)",
+            "low_rpb(0.1214)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0010_d1_v1",
+          "flags": [
+            "low_discrimination(a=0.327)"
+          ]
+        },
+        {
+          "item_id": "tf_s1_0012_d3_v1",
+          "flags": [
+            "low_discrimination(a=0.357)"
+          ]
+        }
+      ]
+    }
+  },
+  "task_family_metrics": {
+    "TF-A1": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9842,
+      "mean_rpb": 0.5908,
+      "mean_discrimination": 0.382,
+      "effective_range_pct": 85.0
+    },
+    "TF-A2": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9842,
+      "mean_rpb": 0.5952,
+      "mean_discrimination": 0.446,
+      "effective_range_pct": 87.0
+    },
+    "TF-A3": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9831,
+      "mean_rpb": 0.5785,
+      "mean_discrimination": 0.448,
+      "effective_range_pct": 87.0
+    },
+    "TF-E1": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9828,
+      "mean_rpb": 0.5723,
+      "mean_discrimination": 0.414,
+      "effective_range_pct": 85.0
+    },
+    "TF-E2": {
+      "n_items": 100,
+      "cronbach_alpha": 0.983,
+      "mean_rpb": 0.5759,
+      "mean_discrimination": 0.394,
+      "effective_range_pct": 83.0
+    },
+    "TF-E3": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9819,
+      "mean_rpb": 0.5567,
+      "mean_discrimination": 0.411,
+      "effective_range_pct": 84.0
+    },
+    "TF-L1": {
+      "n_items": 100,
+      "cronbach_alpha": 0.983,
+      "mean_rpb": 0.5697,
+      "mean_discrimination": 0.386,
+      "effective_range_pct": 80.0
+    },
+    "TF-L2": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9842,
+      "mean_rpb": 0.5894,
+      "mean_discrimination": 0.414,
+      "effective_range_pct": 87.0
+    },
+    "TF-L3": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9856,
+      "mean_rpb": 0.619,
+      "mean_discrimination": 0.404,
+      "effective_range_pct": 90.0
+    },
+    "TF-M1": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9805,
+      "mean_rpb": 0.5366,
+      "mean_discrimination": 0.365,
+      "effective_range_pct": 81.0
+    },
+    "TF-M2": {
+      "n_items": 100,
+      "cronbach_alpha": 0.98,
+      "mean_rpb": 0.5228,
+      "mean_discrimination": 0.328,
+      "effective_range_pct": 85.0
+    },
+    "TF-M3": {
+      "n_items": 100,
+      "cronbach_alpha": 0.98,
+      "mean_rpb": 0.5333,
+      "mean_discrimination": 0.38,
+      "effective_range_pct": 78.0
+    },
+    "TF-S1": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9795,
+      "mean_rpb": 0.5201,
+      "mean_discrimination": 0.351,
+      "effective_range_pct": 91.0
+    },
+    "TF-S2": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9781,
+      "mean_rpb": 0.512,
+      "mean_discrimination": 0.353,
+      "effective_range_pct": 79.0
+    },
+    "TF-S3": {
+      "n_items": 100,
+      "cronbach_alpha": 0.9796,
+      "mean_rpb": 0.5068,
+      "mean_discrimination": 0.322,
+      "effective_range_pct": 80.0
+    }
+  },
+  "cogprint_profiles": {
+    "T1_weak": {
+      "attention": 0.29333333333333333,
+      "executive": 0.25333333333333335,
+      "learning": 0.2966666666666667,
+      "metacognition": 0.28,
+      "social_cognition": 0.25
+    },
+    "T2_basic": {
+      "attention": 0.38333333333333336,
+      "executive": 0.29333333333333333,
+      "learning": 0.36333333333333334,
+      "metacognition": 0.31333333333333335,
+      "social_cognition": 0.34
+    },
+    "T3_mid": {
+      "attention": 0.4033333333333333,
+      "executive": 0.44,
+      "learning": 0.36666666666666664,
+      "metacognition": 0.35333333333333333,
+      "social_cognition": 0.39
+    },
+    "T4_strong": {
+      "attention": 0.4866666666666667,
+      "executive": 0.49,
+      "learning": 0.4666666666666667,
+      "metacognition": 0.45,
+      "social_cognition": 0.47333333333333333
+    },
+    "T5_frontier": {
+      "attention": 0.59,
+      "executive": 0.48,
+      "learning": 0.5133333333333333,
+      "metacognition": 0.52,
+      "social_cognition": 0.51
+    }
+  }
+}

@@ -1,0 +1,15 @@
+\contentsline {section}{\numberline {1}Full 30-Model Leaderboard}{3}{section.1}%
+\contentsline {section}{\numberline {2}Faculty-Level Heatmap Analysis}{6}{section.2}%
+\contentsline {section}{\numberline {3}CogPrint Radar Profiles}{8}{section.3}%
+\contentsline {section}{\numberline {4}Difficulty Discrimination Curves}{9}{section.4}%
+\contentsline {section}{\numberline {5}Faculty Score Distributions}{10}{section.5}%
+\contentsline {section}{\numberline {6}HCSA Composite and Cognitive Balance}{11}{section.6}%
+\contentsline {section}{\numberline {7}Psychometric Validation}{12}{section.7}%
+\contentsline {section}{\numberline {8}Vendor-Level and Scale Analysis}{13}{section.8}%
+\contentsline {section}{\numberline {9}Novel Insights and Discriminatory Power}{13}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Insight 1: The Learning Gap is Universal and Architectural}{13}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Insight 2: Faculty-Locked Specialization Creates Misleading Rankings}{13}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Insight 3: Metacognition is Orthogonal to Problem-Solving}{14}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Insight 4: The Benchmark Provides a Meaningful Gradient}{14}{subsection.9.4}%
+\contentsline {subsection}{\numberline {9.5}Insight 5: Thinking Modes Do Not Help}{14}{subsection.9.5}%
+\contentsline {section}{\numberline {10}Summary}{14}{section.10}%

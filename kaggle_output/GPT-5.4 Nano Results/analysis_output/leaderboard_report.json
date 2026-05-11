@@ -1,0 +1,337 @@
+{
+  "entries": [
+    {
+      "model_name": "\ud83e\udd16 openai/gpt-5.4-nano-2026-03-17",
+      "overall_score": 0.253,
+      "overall_pass_fail": "FAIL",
+      "total_items": 1500,
+      "total_correct": 442,
+      "eval_time_seconds": 4062.3,
+      "cogprint": {
+        "faculty_vector": {
+          "L": 0.005377777777777778,
+          "E": 0.4262088,
+          "A": 0.21374378789257356,
+          "M": 0.4739875481921065,
+          "S": 0.35162779492803226
+        },
+        "interaction_vector": {},
+        "igm_vector": {},
+        "general_cognitive_integration": 0.0,
+        "contamination_resistance": 1.0,
+        "reliability": 1.0,
+        "cognex_score": 0.253,
+        "version": "cognex5_v1.0"
+      },
+      "faculties": [
+        {
+          "faculty": "learning",
+          "display_name": "Learning & Generalisation",
+          "fis_score": 0.0054,
+          "pass_fail": "FAIL",
+          "by_difficulty": {
+            "1": 0.0111,
+            "2": 0.0056,
+            "3": 0.0056,
+            "4": 0.0,
+            "5": 0.0
+          },
+          "task_families": [
+            {
+              "task_family": "TF-L1",
+              "display_name": "Rule Induction",
+              "item_count": 100,
+              "mean_score": 0.0133,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.0333,
+                "2": 0.0167,
+                "3": 0.0167,
+                "4": 0.0,
+                "5": 0.0
+              }
+            },
+            {
+              "task_family": "TF-L2",
+              "display_name": "Concept Formation",
+              "item_count": 100,
+              "mean_score": 0.0,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0
+              }
+            },
+            {
+              "task_family": "TF-L3",
+              "display_name": "Belief Revision",
+              "item_count": 100,
+              "mean_score": 0.0,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "faculty": "executive",
+          "display_name": "Executive Function",
+          "fis_score": 0.4262,
+          "pass_fail": "FAIL",
+          "by_difficulty": {
+            "1": 0.477,
+            "2": 0.5286,
+            "3": 0.4155,
+            "4": 0.384,
+            "5": 0.3599
+          },
+          "task_families": [
+            {
+              "task_family": "TF-E1",
+              "display_name": "Planning & Allocation",
+              "item_count": 100,
+              "mean_score": 0.9925,
+              "pass_fail": "PASS",
+              "by_difficulty": {
+                "1": 1.005,
+                "2": 1.0075,
+                "3": 0.98,
+                "4": 0.985,
+                "5": 0.985
+              }
+            },
+            {
+              "task_family": "TF-E2",
+              "display_name": "Inhibitory Control",
+              "item_count": 100,
+              "mean_score": 0.0823,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.1467,
+                "2": 0.225,
+                "3": 0.04,
+                "4": 0.0,
+                "5": 0.0
+              }
+            },
+            {
+              "task_family": "TF-E3",
+              "display_name": "Task Switching",
+              "item_count": 100,
+              "mean_score": 0.2242,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.2793,
+                "2": 0.3533,
+                "3": 0.2265,
+                "4": 0.167,
+                "5": 0.0948
+              }
+            }
+          ]
+        },
+        {
+          "faculty": "attention",
+          "display_name": "Attention & Working Memory",
+          "fis_score": 0.2137,
+          "pass_fail": "FAIL",
+          "by_difficulty": {
+            "1": 0.2004,
+            "2": 0.2176,
+            "3": 0.2686,
+            "4": 0.2944,
+            "5": 0.0877
+          },
+          "task_families": [
+            {
+              "task_family": "TF-A1",
+              "display_name": "Selective Attention",
+              "item_count": 100,
+              "mean_score": 0.2853,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.4521,
+                "2": 0.2854,
+                "3": 0.2625,
+                "4": 0.2795,
+                "5": 0.1471
+              }
+            },
+            {
+              "task_family": "TF-A2",
+              "display_name": "Sustained Vigilance",
+              "item_count": 100,
+              "mean_score": 0.3559,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.149,
+                "2": 0.3675,
+                "3": 0.5433,
+                "4": 0.6038,
+                "5": 0.116
+              }
+            },
+            {
+              "task_family": "TF-A3",
+              "display_name": "Divided Attention",
+              "item_count": 100,
+              "mean_score": 0.0,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "faculty": "metacognition",
+          "display_name": "Metacognition & Self-Monitoring",
+          "fis_score": 0.474,
+          "pass_fail": "FAIL",
+          "by_difficulty": {
+            "1": 0.4447,
+            "2": 0.5101,
+            "3": 0.5062,
+            "4": 0.4359,
+            "5": 0.55
+          },
+          "task_families": [
+            {
+              "task_family": "TF-M1",
+              "display_name": "Confidence Calibration",
+              "item_count": 100,
+              "mean_score": 0.7275,
+              "pass_fail": "PASS",
+              "by_difficulty": {
+                "1": 0.7881,
+                "2": 0.8137,
+                "3": 0.7075,
+                "4": 0.6618,
+                "5": 0.6666
+              }
+            },
+            {
+              "task_family": "TF-M2",
+              "display_name": "Error Detection",
+              "item_count": 100,
+              "mean_score": 0.3906,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.496,
+                "2": 0.4167,
+                "3": 0.4361,
+                "4": 0.1958,
+                "5": 0.4084
+              }
+            },
+            {
+              "task_family": "TF-M3",
+              "display_name": "Epistemic Humility",
+              "item_count": 100,
+              "mean_score": 0.35,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.05,
+                "2": 0.3,
+                "3": 0.375,
+                "4": 0.45,
+                "5": 0.575
+              }
+            }
+          ]
+        },
+        {
+          "faculty": "social_cognition",
+          "display_name": "Social Cognition",
+          "fis_score": 0.3516,
+          "pass_fail": "FAIL",
+          "by_difficulty": {
+            "1": 0.3152,
+            "2": 0.4786,
+            "3": 0.2579,
+            "4": 0.3818,
+            "5": 0.2967
+          },
+          "task_families": [
+            {
+              "task_family": "TF-S1",
+              "display_name": "Theory of Mind",
+              "item_count": 100,
+              "mean_score": 0.3081,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.2946,
+                "2": 0.498,
+                "3": 0.1611,
+                "4": 0.2221,
+                "5": 0.3646
+              }
+            },
+            {
+              "task_family": "TF-S2",
+              "display_name": "Pragmatic Inference",
+              "item_count": 100,
+              "mean_score": 0.1675,
+              "pass_fail": "FAIL",
+              "by_difficulty": {
+                "1": 0.1872,
+                "2": 0.1763,
+                "3": 0.1476,
+                "4": 0.1637,
+                "5": 0.1629
+              }
+            },
+            {
+              "task_family": "TF-S3",
+              "display_name": "Perspective Tracking",
+              "item_count": 100,
+              "mean_score": 0.5625,
+              "pass_fail": "PASS",
+              "by_difficulty": {
+                "1": 0.4637,
+                "2": 0.7615,
+                "3": 0.4651,
+                "4": 0.7597,
+                "5": 0.3626
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "comparison": {},
+  "scorecard": {
+    "cognex_score": 0.253,
+    "accuracy": 0.2946666666666667,
+    "total_items": 1500,
+    "total_correct": 442,
+    "cognitive_balance_index": 0.35743182337877144,
+    "difficulty_profile": {
+      "1": 0.2896691669091876,
+      "2": 0.34809783472794814,
+      "3": 0.29075606990704905,
+      "4": 0.2992283985932319,
+      "5": 0.25887033797458114
+    },
+    "faculty_scores": {
+      "L": 0.005377777777777778,
+      "E": 0.4262088,
+      "A": 0.21374378789257356,
+      "M": 0.4739875481921065,
+      "S": 0.35162779492803226
+    }
+  }
+}

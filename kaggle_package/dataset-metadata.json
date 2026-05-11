@@ -1,0 +1,20 @@
+{
+  "title": "COGNEX-5 AGI Evaluation Framework",
+  "id": "your-username/cognex5-agi-eval-framework",
+  "subtitle": "Full-spectrum cognitive evaluation across 5 faculties, 15 task families, 1,500 items",
+  "description": "COGNEX-5 is an AGI evaluation benchmark that measures how AI models think, not just what they know. It tests five core cognitive faculties — Learning & Generalisation, Executive Function, Attention & Working Memory, Metacognition & Self-Monitoring, and Social Cognition — across 15 task families and 1,500 psychometrically calibrated items at five difficulty levels (D1–D5). Unlike traditional benchmarks that reward pattern-matching to training data, COGNEX-5 uses novel, procedurally generated tasks that resist memorisation and require genuine cognitive processing. Each model receives a CogPrint (multidimensional cognitive profile) and a CogNEx composite score, scored through a Hierarchical Cognitive Scoring Architecture (HCSA) grounded in IRT psychometrics. Key features: dual-resolution evaluation (modular faculty-level tests + cross-faculty integration tasks), difficulty-calibrated items with validated discrimination gradients, Cognitive Balance Index that penalises models acing one faculty but failing others, and publication-quality diagnostics. Built for the Kaggle × Google DeepMind Measuring Progress Toward AGI benchmark challenge.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "agi",
+    "evaluation",
+    "benchmark",
+    "psychometrics",
+    "cognitive-science",
+    "irt"
+  ],
+  "resources": []
+}
